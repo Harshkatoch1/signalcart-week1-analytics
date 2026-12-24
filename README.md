@@ -19,10 +19,10 @@ These results are descriptive. They do not prove why sales changed, and the shor
 - Full source data in three compressed parts, a data dictionary, and a reproducible Python pipeline.
 - Quality audit, monthly/country/product/customer tables, and a data-backed dashboard prototype.
 - Power BI import instructions, Power Query M, DAX measures, field map, theme, and a report page blueprint.
-- A static dashboard preview with a GitHub Pages workflow for a shareable prototype link.
+- A static dashboard preview ready for GitHub Pages publication from the `docs/` folder.
 - An editable presentation and a concise project description for the internship submission.
 
-The report prototype is Power BI-ready. This workspace does not have Power BI Desktop, so the package does not claim to contain a tested `.pbix` file. Open `powerbi/README.md` to load the prepared tables and build the report page in Desktop. `site/` contains a static, public preview; it is not a Power BI service report.
+The report prototype is Power BI-ready. Power BI Desktop could not be installed in this workspace, so the package does not claim to contain a tested `.pbix` file. Open `powerbi/README.md` to load the prepared tables and build the report page in Desktop. `docs/index.html` and `docs/dashboard_prototype.svg` provide a static, public preview; it is not a Power BI service report.
 
 ## Run the analysis
 
@@ -41,12 +41,11 @@ The pipeline reads `data/raw/uci_online_retail_part*.csv.gz`, audits the input, 
 ```text
 data/raw/                 Original UCI transaction rows, split into 3 gzip files
 data/processed/           Eligible sales, returns audit, and analysis tables
-docs/                     Project plan and data dictionary
+docs/                     Project plan, data dictionary and live dashboard preview
 notebooks/                Jupyter walkthrough for the first data check
 powerbi/                  Power Query, DAX, theme and report blueprint
 presentation/             Editable Week 1 deck and its builder source
 reports/                  Findings, audit outputs and dashboard prototype
-site/                     Static dashboard preview for GitHub Pages
 src/build_analysis.py     Reproducible cleaning and analysis pipeline
 ```
 
@@ -61,6 +60,9 @@ Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. DOI
 - Recorded return/cancellation lines are shown separately. They are not a customer-level return rate because the source does not provide a reliable original-order link for every adjustment.
 - The date range has only one complete annual cycle and an incomplete December 2011. Forecasting is a next-phase task after stronger validation.
 
-## Submission text
+## Live links
 
-An 80–150 word description and a LinkedIn draft are in `docs/submission_copy.md`. Repository and deployment links remain blank until you publish them.
+- Public GitHub repository: https://github.com/Harshkatoch1/signalcart-week1-analytics
+- Dashboard preview: https://harshkatoch1.github.io/signalcart-week1-analytics/
+
+An 80–150 word description and a LinkedIn draft are in `docs/submission_copy.md`.
