@@ -1,6 +1,6 @@
 # Submission copy
 
-## Project description (110 words)
+## Project description (113 words)
 
 SignalCart is a sales reliability and repeat growth analysis built with the UCI Online Retail transaction dataset. I audited 541,909 invoice lines, removed exact duplicates, separated cancellations and non-positive prices, and kept anonymous sales in the business total while limiting customer analysis to identified buyers. The project reports £10.64 million in eligible sales before returns across 19,960 invoices. It finds that 24.9% of raw lines lack a customer ID, the UK contributes 84.6% of sales, and 2,845 identified buyers placed multiple orders. A single 80,995-unit invoice is flagged for review rather than removed. The package includes Python outputs, a Power BI build kit, a dashboard prototype, a data dictionary, and an editable presentation.
 
@@ -10,7 +10,7 @@ I built SignalCart, a Week 1 sales analytics project using the UCI Online Retail
 
 ## Links to fill after publication
 
-- GitHub repository: pending publication
-- Deployment: GitHub Pages static preview (link appears after the first successful publish)
+- GitHub repository: https://github.com/Harshkatoch1/signalcart-week1-analytics
+- Deployment: https://harshkatoch1.github.io/signalcart-week1-analytics/
 - LinkedIn post: not published
 - Tech stack: Python, pandas, Power BI (Power Query M, DAX, and Desktop build steps), Git, GitHub Pages
