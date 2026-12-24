@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="SignalCart Power BI report page prototype">
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#EAF0F4" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="1600" height="92" rx="0" fill="#2F3F60" stroke="none" stroke-width="0"/>
+<rect x="0" y="89" width="1600" height="5" rx="0" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="44" y="43" font-family="Arial, sans-serif" font-size="18" fill="#75E0C9" font-weight="700" text-anchor="start">SIGNALCART</text>
+<text x="44" y="73" font-family="Arial, sans-serif" font-size="30" fill="#FFFFFF" font-weight="700" text-anchor="start">Revenue reliability</text>
+<text x="1550" y="40" font-family="Arial, sans-serif" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="end">UCI ONLINE RETAIL</text>
+<text x="1550" y="68" font-family="Arial, sans-serif" font-size="14" fill="#C9D4E6" font-weight="400" text-anchor="end">01 DEC 2010 – 09 DEC 2011  |  GBP</text>
+<rect x="42" y="116" width="365" height="126" rx="16" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect x="42" y="116" width="7" height="126" rx="3" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="66" y="146" font-family="Arial, sans-serif" font-size="13" fill="#697791" font-weight="700" text-anchor="start">SALES BEFORE RETURNS</text>
+<text x="66" y="194" font-family="Arial, sans-serif" font-size="34" fill="#2F3F60" font-weight="700" text-anchor="start">£10.64m</text>
+<text x="66" y="222" font-family="Arial, sans-serif" font-size="13" fill="#697791" font-weight="400" text-anchor="start">Positive lines after stated exclusions</text>
+<rect x="427" y="116" width="365" height="126" rx="16" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect x="427" y="116" width="7" height="126" rx="3" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="451" y="146" font-family="Arial, sans-serif" font-size="13" fill="#697791" font-weight="700" text-anchor="start">ELIGIBLE INVOICES</text>
+<text x="451" y="194" font-family="Arial, sans-serif" font-size="34" fill="#2F3F60" font-weight="700" text-anchor="start">19,960</text>
+<text x="451" y="222" font-family="Arial, sans-serif" font-size="13" fill="#697791" font-weight="400" text-anchor="start">Distinct invoice numbers</text>
+<rect x="812" y="116" width="365" height="126" rx="16" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect x="812" y="116" width="7" height="126" rx="3" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="836" y="146" font-family="Arial, sans-serif" font-size="13" fill="#697791" font-weight="700" text-anchor="start">IDENTIFIED CUSTOMERS</text>
+<text x="836" y="194" font-family="Arial, sans-serif" font-size="34" fill="#2F3F60" font-weight="700" text-anchor="start">4,338</text>
+<text x="836" y="222" font-family="Arial, sans-serif" font-size="13" fill="#697791" font-weight="400" text-anchor="start">Known IDs in eligible sales</text>
+<rect x="1197" y="116" width="365" height="126" rx="16" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect x="1197" y="116" width="7" height="126" rx="3" fill="#F2A63A" stroke="none" stroke-width="0"/>
+<text x="1221" y="146" font-family="Arial, sans-serif" font-size="13" fill="#697791" font-weight="700" text-anchor="start">RECORDED ADJUSTMENTS</text>
+<text x="1221" y="194" font-family="Arial, sans-serif" font-size="34" fill="#2F3F60" font-weight="700" text-anchor="start">£894k</text>
+<text x="1221" y="222" font-family="Arial, sans-serif" font-size="13" fill="#697791" font-weight="400" text-anchor="start">Absolute value; audit view</text>
+<rect x="42" y="262" width="920" height="386" rx="18" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="68" y="301" font-family="Arial, sans-serif" font-size="22" fill="#2F3F60" font-weight="700" text-anchor="start">Monthly sales</text>
+<text x="68" y="326" font-family="Arial, sans-serif" font-size="14" fill="#697791" font-weight="400" text-anchor="start">Eligible positive sales before recorded returns  ·  £m</text>
+<line x1="84" y1="566.0" x2="904" y2="566.0" stroke="#E3E9EF" stroke-width="1"/>
+<text x="72" y="571.0" font-family="Arial, sans-serif" font-size="12" fill="#697791" font-weight="400" text-anchor="end">0.0</text>
+<line x1="84" y1="496.0" x2="904" y2="496.0" stroke="#E3E9EF" stroke-width="1"/>
+<text x="72" y="501.0" font-family="Arial, sans-serif" font-size="12" fill="#697791" font-weight="400" text-anchor="end">0.5</text>
+<line x1="84" y1="426.0" x2="904" y2="426.0" stroke="#E3E9EF" stroke-width="1"/>
+<text x="72" y="431.0" font-family="Arial, sans-serif" font-size="12" fill="#697791" font-weight="400" text-anchor="end">1.0</text>
+<line x1="84" y1="356.0" x2="904" y2="356.0" stroke="#E3E9EF" stroke-width="1"/>
+<text x="72" y="361.0" font-family="Arial, sans-serif" font-size="12" fill="#697791" font-weight="400" text-anchor="end">1.5</text>
+<rect x="84.0" y="451.3" width="52.9" height="114.7" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="110.46153846153845" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Dec</text>
+<rect x="147.9" y="469.7" width="52.9" height="96.3" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="174.38461538461536" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Jan</text>
+<rect x="211.8" y="493.0" width="52.9" height="73.0" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="238.3076923076923" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Feb</text>
+<rect x="275.8" y="466.0" width="52.9" height="100.0" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="302.2307692307692" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Mar</text>
+<rect x="339.7" y="491.0" width="52.9" height="75.0" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="366.15384615384613" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Apr</text>
+<rect x="403.6" y="458.6" width="52.9" height="107.4" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="430.07692307692304" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">May</text>
+<rect x="467.5" y="459.8" width="52.9" height="106.2" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="494.0" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Jun</text>
+<rect x="531.5" y="465.7" width="52.9" height="100.3" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="557.9230769230769" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Jul</text>
+<rect x="595.4" y="460.2" width="52.9" height="105.8" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="621.8461538461538" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Aug</text>
+<rect x="659.3" y="418.5" width="52.9" height="147.5" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="685.7692307692307" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Sep</text>
+<rect x="723.2" y="405.2" width="52.9" height="160.8" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="749.6923076923076" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Oct</text>
+<rect x="787.2" y="356.0" width="52.9" height="210.0" rx="4" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="813.6153846153845" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Nov</text>
+<rect x="851.1" y="476.9" width="52.9" height="89.1" rx="4" fill="#F2A63A" stroke="none" stroke-width="0"/>
+<text x="877.5384615384615" y="588" font-family="Arial, sans-serif" font-size="11" fill="#697791" font-weight="400" text-anchor="middle">Dec</text>
+<text x="904" y="610" font-family="Arial, sans-serif" font-size="13" fill="#F2A63A" font-weight="700" text-anchor="end">Dec 2011 is partial through the 9th</text>
+<rect x="982" y="262" width="576" height="386" rx="18" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1008" y="301" font-family="Arial, sans-serif" font-size="22" fill="#2F3F60" font-weight="700" text-anchor="start">Where sales come from</text>
+<text x="1008" y="326" font-family="Arial, sans-serif" font-size="14" fill="#697791" font-weight="400" text-anchor="start">Share of eligible sales value</text>
+<text x="1008" y="384" font-family="Arial, sans-serif" font-size="15" fill="#31415E" font-weight="600" text-anchor="start">United Kingdom</text>
+<rect x="1155" y="368" width="280" height="22" rx="11" fill="#EDF1F4" stroke="none" stroke-width="0"/>
+<rect x="1155" y="368" width="280.0" height="22" rx="11" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="1532" y="385" font-family="Arial, sans-serif" font-size="15" fill="#2F3F60" font-weight="700" text-anchor="end">84.6%</text>
+<text x="1008" y="432" font-family="Arial, sans-serif" font-size="15" fill="#31415E" font-weight="600" text-anchor="start">Netherlands</text>
+<rect x="1155" y="416" width="280" height="22" rx="11" fill="#EDF1F4" stroke="none" stroke-width="0"/>
+<rect x="1155" y="416" width="8.878832186895092" height="22" rx="11" fill="#83D9C8" stroke="none" stroke-width="0"/>
+<text x="1532" y="433" font-family="Arial, sans-serif" font-size="15" fill="#2F3F60" font-weight="700" text-anchor="end">2.7%</text>
+<text x="1008" y="480" font-family="Arial, sans-serif" font-size="15" fill="#31415E" font-weight="600" text-anchor="start">EIRE</text>
+<rect x="1155" y="464" width="280" height="22" rx="11" fill="#EDF1F4" stroke="none" stroke-width="0"/>
+<rect x="1155" y="464" width="8.80710946369189" height="22" rx="11" fill="#83D9C8" stroke="none" stroke-width="0"/>
+<text x="1532" y="481" font-family="Arial, sans-serif" font-size="15" fill="#2F3F60" font-weight="700" text-anchor="end">2.7%</text>
+<text x="1008" y="528" font-family="Arial, sans-serif" font-size="15" fill="#31415E" font-weight="600" text-anchor="start">Germany</text>
+<rect x="1155" y="512" width="280" height="22" rx="11" fill="#EDF1F4" stroke="none" stroke-width="0"/>
+<rect x="1155" y="512" width="7.113060683726652" height="22" rx="11" fill="#83D9C8" stroke="none" stroke-width="0"/>
+<text x="1532" y="529" font-family="Arial, sans-serif" font-size="15" fill="#2F3F60" font-weight="700" text-anchor="end">2.1%</text>
+<text x="1008" y="576" font-family="Arial, sans-serif" font-size="15" fill="#31415E" font-weight="600" text-anchor="start">France</text>
+<rect x="1155" y="560" width="280" height="22" rx="11" fill="#EDF1F4" stroke="none" stroke-width="0"/>
+<rect x="1155" y="560" width="6.520414598224634" height="22" rx="11" fill="#83D9C8" stroke="none" stroke-width="0"/>
+<text x="1532" y="577" font-family="Arial, sans-serif" font-size="15" fill="#2F3F60" font-weight="700" text-anchor="end">2.0%</text>
+<text x="1008" y="616" font-family="Arial, sans-serif" font-size="13" fill="#697791" font-weight="400" text-anchor="start">UK concentration is a portfolio exposure, not a growth driver.</text>
+<rect x="42" y="670" width="742" height="282" rx="18" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="68" y="710" font-family="Arial, sans-serif" font-size="22" fill="#2F3F60" font-weight="700" text-anchor="start">Customer signal</text>
+<text x="68" y="736" font-family="Arial, sans-serif" font-size="14" fill="#697791" font-weight="400" text-anchor="start">Identity missing on 24.9% of raw lines</text>
+<text x="68" y="788" font-family="Arial, sans-serif" font-size="32" fill="#20B89A" font-weight="700" text-anchor="start">16.5%</text>
+<text x="68" y="814" font-family="Arial, sans-serif" font-size="14" fill="#31415E" font-weight="400" text-anchor="start">of eligible sales value has no customer ID</text>
+<rect x="68" y="840" width="670" height="22" rx="11" fill="#E7EDF1" stroke="none" stroke-width="0"/>
+<rect x="68" y="840" width="110.48412306119413" height="22" rx="11" fill="#F2A63A" stroke="none" stroke-width="0"/>
+<text x="68" y="892" font-family="Arial, sans-serif" font-size="15" fill="#31415E" font-weight="600" text-anchor="start">2,845 of 4,338 identified buyers ordered at least twice</text>
+<text x="68" y="921" font-family="Arial, sans-serif" font-size="14" fill="#697791" font-weight="400" text-anchor="start">93.1% of identified-customer sales came from multi-order buyers</text>
+<rect x="804" y="670" width="754" height="282" rx="18" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="830" y="710" font-family="Arial, sans-serif" font-size="22" fill="#2F3F60" font-weight="700" text-anchor="start">Product and data check</text>
+<text x="830" y="736" font-family="Arial, sans-serif" font-size="14" fill="#697791" font-weight="400" text-anchor="start">Top physical SKUs by sales value  ·  source has no category field</text>
+<text x="830" y="778" font-family="Arial, sans-serif" font-size="12" fill="#31415E" font-weight="600" text-anchor="start">22423  REGENCY CAKESTAND 3 TIER</text>
+<rect x="1100" y="764" width="280" height="16" rx="8" fill="#EDF1F4" stroke="none" stroke-width="0"/>
+<rect x="1100" y="764" width="280.0" height="16" rx="8" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="1528" y="777" font-family="Arial, sans-serif" font-size="12" fill="#2F3F60" font-weight="700" text-anchor="end">£174k</text>
+<text x="830" y="809" font-family="Arial, sans-serif" font-size="12" fill="#31415E" font-weight="600" text-anchor="start">23843  PAPER CRAFT, LITTLE BIRD</text>
+<rect x="1100" y="795" width="280" height="16" rx="8" fill="#EDF1F4" stroke="none" stroke-width="0"/>
+<rect x="1100" y="795" width="270.8568280008319" height="16" rx="8" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="1528" y="808" font-family="Arial, sans-serif" font-size="12" fill="#2F3F60" font-weight="700" text-anchor="end">£168k</text>
+<text x="830" y="840" font-family="Arial, sans-serif" font-size="12" fill="#31415E" font-weight="600" text-anchor="start">85123A  WHITE HANGING HEART T-LI</text>
+<rect x="1100" y="826" width="280" height="16" rx="8" fill="#EDF1F4" stroke="none" stroke-width="0"/>
+<rect x="1100" y="826" width="167.66288076233027" height="16" rx="8" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="1528" y="839" font-family="Arial, sans-serif" font-size="12" fill="#2F3F60" font-weight="700" text-anchor="end">£104k</text>
+<text x="830" y="871" font-family="Arial, sans-serif" font-size="12" fill="#31415E" font-weight="600" text-anchor="start">47566  PARTY BUNTING</text>
+<rect x="1100" y="857" width="280" height="16" rx="8" fill="#EDF1F4" stroke="none" stroke-width="0"/>
+<rect x="1100" y="857" width="159.88296735798724" height="16" rx="8" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="1528" y="870" font-family="Arial, sans-serif" font-size="12" fill="#2F3F60" font-weight="700" text-anchor="end">£99k</text>
+<text x="830" y="902" font-family="Arial, sans-serif" font-size="12" fill="#31415E" font-weight="600" text-anchor="start">85099B  JUMBO BAG RED RETROSPOT</text>
+<rect x="1100" y="888" width="280" height="16" rx="8" fill="#EDF1F4" stroke="none" stroke-width="0"/>
+<rect x="1100" y="888" width="151.385338730317" height="16" rx="8" fill="#20B89A" stroke="none" stroke-width="0"/>
+<text x="1528" y="901" font-family="Arial, sans-serif" font-size="12" fill="#2F3F60" font-weight="700" text-anchor="end">£94k</text>
+<text x="830" y="932" font-family="Arial, sans-serif" font-size="14" fill="#F2A63A" font-weight="700" text-anchor="start">Review the 80,995-unit invoice (£168.5k) before forecasting.</text>
+<text x="42" y="982" font-family="Arial, sans-serif" font-size="12" fill="#697791">Method: exact duplicates removed; positive quantity and price; cancellation lines excluded from sales. RFM uses identified buyers only.</text>
+</svg>
