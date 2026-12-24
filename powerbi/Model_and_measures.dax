@@ -1,0 +1,89 @@
+// Create these calculated dimensions after FactSales and FactReturns are loaded.
+
+DimDate =
+VAR FirstDate = MINX ( FactSales, FactSales[InvoiceDateDate] )
+VAR LastDate = MAXX ( FactSales, FactSales[InvoiceDateDate] )
+RETURN
+    ADDCOLUMNS (
+        CALENDAR ( FirstDate, LastDate ),
+        "Year", YEAR ( [Date] ),
+        "MonthStart", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+        "MonthNumber", MONTH ( [Date] ),
+        "MonthLabel", FORMAT ( [Date], "MMM yyyy" )
+    )
+
+DimCountry =
+    DISTINCT (
+        UNION (
+            SELECTCOLUMNS ( FactSales, "Country", FactSales[Country] ),
+            SELECTCOLUMNS ( FactReturns, "Country", FactReturns[Country] )
+        )
+    )
+
+DimProduct =
+    DISTINCT (
+        UNION (
+            SELECTCOLUMNS ( FactSales, "StockCode", FactSales[StockCode], "Description", FactSales[Description] ),
+            SELECTCOLUMNS ( FactReturns, "StockCode", FactReturns[StockCode], "Description", FactReturns[Description] )
+        )
+    )
+
+DimCustomer =
+    FILTER (
+        DISTINCT (
+            UNION (
+                SELECTCOLUMNS ( FactSales, "CustomerID", FactSales[CustomerID] ),
+                SELECTCOLUMNS ( FactReturns, "CustomerID", FactReturns[CustomerID] )
+            )
+        ),
+        NOT ISBLANK ( [CustomerID] )
+    )
+
+// Add the following measures to a dedicated Measures table.
+
+Sales Before Returns (£) = SUM ( FactSales[LineRevenueGBP] )
+
+Eligible Invoices = DISTINCTCOUNT ( FactSales[InvoiceNo] )
+
+Units Sold = SUM ( FactSales[Quantity] )
+
+Identified Customers =
+    CALCULATE (
+        DISTINCTCOUNT ( FactSales[CustomerID] ),
+        FILTER ( FactSales, NOT ISBLANK ( FactSales[CustomerID] ) )
+    )
+
+Average Order Value (£) = DIVIDE ( [Sales Before Returns (£)], [Eligible Invoices] )
+
+Anonymous Sales (£) =
+    CALCULATE ( [Sales Before Returns (£)], FILTER ( FactSales, ISBLANK ( FactSales[CustomerID] ) ) )
+
+Anonymous Sales Share = DIVIDE ( [Anonymous Sales (£)], [Sales Before Returns (£)] )
+
+Multi-order Customers =
+    COUNTROWS (
+        FILTER (
+            VALUES ( DimCustomer[CustomerID] ),
+            CALCULATE ( DISTINCTCOUNT ( FactSales[InvoiceNo] ) ) >= 2
+        )
+    )
+
+Multi-order Sales (£) =
+    SUMX (
+        FILTER (
+            VALUES ( DimCustomer[CustomerID] ),
+            CALCULATE ( DISTINCTCOUNT ( FactSales[InvoiceNo] ) ) >= 2
+        ),
+        CALCULATE ( [Sales Before Returns (£)] )
+    )
+
+Multi-order Sales Share of Identified =
+    DIVIDE (
+        [Multi-order Sales (£)],
+        CALCULATE ( [Sales Before Returns (£)], FILTER ( FactSales, NOT ISBLANK ( FactSales[CustomerID] ) ) )
+    )
+
+Recorded Adjustment Value (£) = SUM ( FactReturns[AdjustmentValueGBP] )
+
+// Treat the RFM table as a separate descriptive summary if importing customer_rfm.csv.
+// Its quintile rules are documented in docs/PROJECT_PLAN.md. They are not a churn model.
