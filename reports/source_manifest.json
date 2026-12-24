@@ -1,0 +1,17 @@
+[
+  {
+    "file": "data/raw/uci_online_retail_part1.csv.gz",
+    "bytes": 2486827,
+    "sha256": "95bc2eb25a23d07eecf53d08f365b4235756ccbd67b1882a2912e57e16bf8b23"
+  },
+  {
+    "file": "data/raw/uci_online_retail_part2.csv.gz",
+    "bytes": 2477768,
+    "sha256": "0b467b743db101c822b99888c47054597e5484e886c83585f619cbf32f8e1314"
+  },
+  {
+    "file": "data/raw/uci_online_retail_part3.csv.gz",
+    "bytes": 2533435,
+    "sha256": "50e0df4b6513b6c6bb87e0e6f1dfe0495060d3fdbc3a71b096f7461b4c673732"
+  }
+]
