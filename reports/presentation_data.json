@@ -1,0 +1,186 @@
+{
+  "summary": {
+    "raw_rows": 541909,
+    "raw_columns": 8,
+    "raw_exact_duplicate_rows": 5268,
+    "missing_customer_id_rows": 135080,
+    "missing_customer_id_pct": 24.926694334288598,
+    "missing_description_rows": 1454,
+    "missing_country_rows": 0,
+    "raw_cancellation_invoice_rows": 9288,
+    "raw_negative_quantity_rows": 10624,
+    "raw_zero_or_negative_price_rows": 2517,
+    "cancellation_invoice_rows_after_dedup": 9251,
+    "negative_quantity_rows_after_dedup": 10587,
+    "zero_or_negative_price_rows_after_dedup": 2512,
+    "missing_required_field_rows_after_dedup": 0,
+    "analysis_sales_rows": 524878,
+    "return_or_adjustment_rows": 9251,
+    "analysis_period_start": "2010-12-01",
+    "analysis_period_end": "2011-12-09",
+    "country_count": 38,
+    "sku_count_raw": 4070,
+    "known_customers": 4338,
+    "sales_revenue_before_returns_gbp": 10642110.804000001,
+    "return_adjustment_value_gbp_abs": 893979.73,
+    "sales_orders": 19960,
+    "sales_units": 5572420,
+    "largest_positive_line_gbp": 168469.6,
+    "largest_positive_line_revenue_share_pct": 1.5830468513509377,
+    "largest_positive_line_quantity": 80995,
+    "largest_positive_line_stock_code": "23843",
+    "largest_positive_line_description": "PAPER CRAFT, LITTLE BIRDIE",
+    "largest_positive_line_invoice": "581483",
+    "known_customer_revenue_gbp": 8887208.894000001,
+    "anonymous_customer_revenue_gbp": 1754901.9099999997,
+    "anonymous_revenue_share_pct": 16.490167621073752,
+    "repeat_customers": 2845,
+    "repeat_customer_share_pct_of_identified": 65.58321807284463,
+    "repeat_customer_revenue_share_pct_of_identified": 93.09131170063392,
+    "rfm_core_customers": 1241,
+    "rfm_core_revenue_share_pct_of_identified": 76.41993274834799,
+    "top_country": "United Kingdom",
+    "top_country_revenue_share_pct": 84.58607751590557,
+    "top_10_sku_revenue_share_pct": 10.817283443123976,
+    "partial_month": "2011-12",
+    "largest_full_month": "2011-11"
+  },
+  "monthly": [
+    {
+      "month": "2010-12",
+      "revenue_gbp": 821452.73,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-01",
+      "revenue_gbp": 689811.61,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-02",
+      "revenue_gbp": 522545.56,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-03",
+      "revenue_gbp": 716215.26,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-04",
+      "revenue_gbp": 536968.491,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-05",
+      "revenue_gbp": 769296.61,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-06",
+      "revenue_gbp": 760547.01,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-07",
+      "revenue_gbp": 718076.121,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-08",
+      "revenue_gbp": 757841.38,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-09",
+      "revenue_gbp": 1056435.192,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-10",
+      "revenue_gbp": 1151263.73,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-11",
+      "revenue_gbp": 1503866.78,
+      "period_status": "Full month"
+    },
+    {
+      "month": "2011-12",
+      "revenue_gbp": 637790.33,
+      "period_status": "Partial month"
+    }
+  ],
+  "countries": [
+    {
+      "country": "United Kingdom",
+      "revenue_gbp": 9001744.094,
+      "share_pct": 84.58607751590557
+    },
+    {
+      "country": "Netherlands",
+      "revenue_gbp": 285446.34,
+      "share_pct": 2.682234241469377
+    },
+    {
+      "country": "EIRE",
+      "revenue_gbp": 283140.52,
+      "share_pct": 2.6605672992389566
+    },
+    {
+      "country": "Germany",
+      "revenue_gbp": 228678.4,
+      "share_pct": 2.148806794175153
+    },
+    {
+      "country": "France",
+      "revenue_gbp": 209625.37,
+      "share_pct": 1.969772480861683
+    }
+  ],
+  "products": [
+    {
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "revenue_gbp": 174156.54
+    },
+    {
+      "stock_code": "23843",
+      "description": "PAPER CRAFT, LITTLE BIRDIE",
+      "revenue_gbp": 168469.6
+    },
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "revenue_gbp": 104284.24
+    },
+    {
+      "stock_code": "47566",
+      "description": "PARTY BUNTING",
+      "revenue_gbp": 99445.23
+    },
+    {
+      "stock_code": "85099B",
+      "description": "JUMBO BAG RED RETROSPOT",
+      "revenue_gbp": 94159.81
+    }
+  ],
+  "rfm_tiers": [
+    {
+      "tier": "Core",
+      "customers": 1241,
+      "revenue_gbp": 6791599.0600000005
+    },
+    {
+      "tier": "Grow",
+      "customers": 1404,
+      "revenue_gbp": 1460697.8429999999
+    },
+    {
+      "tier": "Re-engage",
+      "customers": 1693,
+      "revenue_gbp": 634911.991
+    }
+  ]
+}
