@@ -1,0 +1,7 @@
+{
+  "name": "SignalCart",
+  "dataColors": ["#20B89A", "#2F3F60", "#F2A63A", "#5E83B7", "#0E8174", "#8BD9CA"],
+  "background": "#F3F6F9",
+  "foreground": "#31415E",
+  "tableAccent": "#20B89A"
+}
