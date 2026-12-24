@@ -1,0 +1,16 @@
+# Submission copy
+
+## Project description (110 words)
+
+SignalCart is a sales reliability and repeat growth analysis built with the UCI Online Retail transaction dataset. I audited 541,909 invoice lines, removed exact duplicates, separated cancellations and non-positive prices, and kept anonymous sales in the business total while limiting customer analysis to identified buyers. The project reports £10.64 million in eligible sales before returns across 19,960 invoices. It finds that 24.9% of raw lines lack a customer ID, the UK contributes 84.6% of sales, and 2,845 identified buyers placed multiple orders. A single 80,995-unit invoice is flagged for review rather than removed. The package includes Python outputs, a Power BI build kit, a dashboard prototype, a data dictionary, and an editable presentation.
+
+## LinkedIn draft
+
+I built SignalCart, a Week 1 sales analytics project using the UCI Online Retail dataset. The goal was to make the sales story easier to trust before building a forecast. I audited duplicates, cancellation lines, non-positive prices, missing customer IDs, and one extreme bulk invoice. The analysis keeps anonymous purchases in the sales baseline but separates them from customer retention measures. It also surfaces UK concentration, repeat-order behavior among identified buyers, and the incomplete December 2011 period. I prepared a Power BI report blueprint with DAX measures and import-ready tables, plus a Python pipeline and an editable presentation. Next, I’d validate the bulk order and add a product category map before forecasting. #DataAnalytics #PowerBI #Python
+
+## Links to fill after publication
+
+- GitHub repository: pending publication
+- Deployment: GitHub Pages static preview (link appears after the first successful publish)
+- LinkedIn post: not published
+- Tech stack: Python, pandas, Power BI (Power Query M, DAX, and Desktop build steps), Git, GitHub Pages
