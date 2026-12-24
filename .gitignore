@@ -1,0 +1,7 @@
+/work/
+/outputs/
+__pycache__/
+*.py[cod]
+*.tmp
+**/.presentation-draft/
+.chart-data-*/
