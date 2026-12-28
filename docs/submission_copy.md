@@ -1,8 +1,8 @@
 # Submission copy
 
-## Project description (113 words)
+## Project description (127 words)
 
-SignalCart is a sales reliability and repeat growth analysis using the UCI Online Retail transaction dataset. I audited 541,909 invoice lines, removed exact duplicates, separated cancellations and non-positive prices, and kept anonymous sales in the business total while limiting customer analysis to identified buyers. The project reports £10.64 million in eligible sales before returns across 19,960 invoices. It finds that 24.9% of raw lines lack a customer ID, the UK contributes 84.6% of sales, and 2,845 identified buyers placed multiple orders. A single 80,995-unit invoice is flagged for review rather than removed. The package includes a Python pipeline, a Power BI Desktop report with country, monthly, and weekday views, a data dictionary, and an editable presentation.
+SignalCart is a sales reliability and repeat growth analysis using the UCI Online Retail transaction dataset. I audited 541,909 invoice lines, removed exact duplicates, separated cancellations, non-positive prices, and non-sales adjustment invoices, and kept anonymous sales in the business total while limiting customer analysis to identified buyers. The project reports £10.63 million in eligible product sales before returns across 19,959 invoices. It finds that 24.9% of raw lines lack a customer ID, the UK contributes 84.6% of sales, and 2,845 identified buyers placed multiple orders. A single 80,995-unit invoice is flagged for review rather than removed. The package includes a Python pipeline, a Power BI Desktop report with country, monthly, and weekday views, a data dictionary, and an editable presentation.
 
 ## LinkedIn draft
 
