@@ -18,7 +18,7 @@ Run `python src/build_analysis.py` to reproduce this audit.
 
 ## Clean sales table
 
-After exact duplicate removal, required-key validation, non-positive price exclusion, and cancellation/negative-quantity separation, the sales table contains **524,878 positive invoice lines** across **19,960 invoices**. It retains blank customer IDs. The sales table covers the same observed dates; December 2011 is partial.
+After exact duplicate removal, required-key validation, non-positive price exclusion, and adjustment separation, the sales table contains **524,877 positive product lines** across **19,959 invoices**. It retains blank customer IDs. The three non-sales adjustment invoices, including the `Adjust bad debt` entries, are kept in the adjustment audit. The sales table covers the same observed dates; December 2011 is partial.
 
 ## Type review
 
