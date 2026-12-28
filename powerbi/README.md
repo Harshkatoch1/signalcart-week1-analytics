@@ -12,7 +12,7 @@ The current page includes:
 - Revenue by month in a line chart. December 2011 is partial through December 9; see the project notes for this period caveat.
 - Units by weekday in a column chart.
 
-The page is a first-pass Week 1 prototype. The saved PBIX uses the cleaned sales table only; it does not yet load the separate returns audit or customer RFM table, build the star schema, or add the planned slicers. Power BI's import summary reported 524,878 rows loaded and one error. Review Power Query's error details before using the PBIX for decisions.
+The page is a first-pass Week 1 prototype. The saved PBIX uses the cleaned sales table only; it does not yet load the separate returns audit or customer RFM table, build the star schema, or add the planned slicers. The source cleaning separates the three `Adjust bad debt` invoice lines from product sales, so the product baseline contains 524,877 rows with numeric invoice IDs.
 
 ## Advanced model kit
 
