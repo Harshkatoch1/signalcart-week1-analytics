@@ -18,11 +18,11 @@ These results are descriptive. They do not prove why sales changed, and the shor
 - Planning brief with the business problem, five questions, KPI rules, and a seven-day timeline.
 - Full source data in three compressed parts, a data dictionary, and a reproducible Python pipeline.
 - Quality audit, monthly/country/product/customer tables, and a data-backed dashboard prototype.
-- Power BI import instructions, Power Query M, DAX measures, field map, theme, and a report page blueprint.
+- A Power BI Desktop `.pbix` report plus Power Query M, DAX measures, field map, theme, and an advanced report blueprint.
 - A static dashboard preview ready for GitHub Pages publication from the `docs/` folder.
 - An editable presentation and a concise project description for the internship submission.
 
-The report prototype is Power BI-ready. Power BI Desktop could not be installed in this workspace, so the package does not claim to contain a tested `.pbix` file. Open `powerbi/README.md` to load the prepared tables and build the report page in Desktop. `docs/index.html` and `docs/dashboard_prototype.svg` provide a static, public preview; it is not a Power BI service report.
+Open `powerbi/SignalCart_Week1.pbix` in Power BI Desktop for the one-page report. It contains country revenue, month-by-month revenue, weekday units, and total sales/units cards. The PBIX uses the cleaned sales table; it is a Week 1 prototype and does not include the separate RFM and returns tables or the full star-schema model described by the Power BI kit. `docs/index.html` and `docs/dashboard_prototype.svg` are a static public preview, not an interactive Power BI Service report. The editable slide deck is a narrative showcase with a designed report mockup, not a screenshot of the PBIX.
 
 ## Run the analysis
 
@@ -43,7 +43,7 @@ data/raw/                 Original UCI transaction rows, split into 3 gzip files
 data/processed/           Eligible sales, returns audit, and analysis tables
 docs/                     Project plan, data dictionary and live dashboard preview
 notebooks/                Jupyter walkthrough for the first data check
-powerbi/                  Power Query, DAX, theme and report blueprint
+powerbi/                  Saved PBIX, Power Query, DAX, theme and report blueprint
 presentation/             Editable Week 1 deck and its builder source
 reports/                  Findings, audit outputs and dashboard prototype
 src/build_analysis.py     Reproducible cleaning and analysis pipeline
