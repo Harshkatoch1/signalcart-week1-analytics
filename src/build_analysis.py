@@ -49,15 +49,25 @@ bad_required = invoice_missing | stock_missing | date_missing | country_missing 
 cancel_invoice = dedup["InvoiceNo"].str.upper().str.startswith("C", na=False)
 negative_qty = dedup["Quantity"].lt(0)
 nonpositive_price = dedup["UnitPrice"].le(0)
+numeric_invoice = dedup["InvoiceNo"].str.fullmatch(r"\d+", na=False)
+non_sales_invoice = dedup["InvoiceNo"].notna() & dedup["InvoiceNo"].ne("") & ~numeric_invoice & ~cancel_invoice
 
-valid = dedup.loc[~bad_required & ~nonpositive_price].copy()
-valid["LineValueGBP"] = valid["Quantity"] * valid["UnitPrice"]
-valid["IsAdjustment"] = cancel_invoice.loc[valid.index] | negative_qty.loc[valid.index]
-returns = valid.loc[valid["IsAdjustment"]].copy()
+adjustment_mask = (cancel_invoice | negative_qty) & dedup["UnitPrice"].gt(0) | non_sales_invoice
+returns = dedup.loc[~bad_required & adjustment_mask].copy()
+returns["LineValueGBP"] = returns["Quantity"] * returns["UnitPrice"]
 returns["AdjustmentValueGBP"] = returns["LineValueGBP"].abs()
-returns["AdjustmentReason"] = returns["InvoiceNo"].str.upper().str.startswith("C").map({True: "Cancellation invoice", False: "Negative quantity"})
+returns["AdjustmentReason"] = "Other adjustment"
+returns.loc[returns["InvoiceNo"].str.upper().str.startswith("C", na=False), "AdjustmentReason"] = "Cancellation invoice"
+returns.loc[~returns["InvoiceNo"].str.upper().str.startswith("C", na=False) & returns["Quantity"].lt(0), "AdjustmentReason"] = "Negative quantity"
+returns.loc[non_sales_invoice.loc[returns.index], "AdjustmentReason"] = "Non-sales adjustment invoice"
 
-sales = valid.loc[~valid["IsAdjustment"] & valid["Quantity"].gt(0) & valid["UnitPrice"].gt(0)].copy()
+sales = dedup.loc[
+    ~bad_required
+    & ~nonpositive_price
+    & ~adjustment_mask
+    & dedup["Quantity"].gt(0)
+    & dedup["UnitPrice"].gt(0)
+].copy()
 sales["LineRevenueGBP"] = sales["Quantity"] * sales["UnitPrice"]
 sales["CustomerID"] = sales["CustomerID"].astype("Int64")
 sales["MonthStart"] = sales["InvoiceDate"].dt.to_period("M").dt.to_timestamp()
@@ -140,7 +150,9 @@ quality = {
     "raw_zero_or_negative_price_rows": int(raw_nonpositive_price.sum()),
     "cancellation_invoice_rows_after_dedup": int(cancel_invoice.sum()),
     "negative_quantity_rows_after_dedup": int(negative_qty.sum()),
+    "non_sales_invoice_rows_after_dedup": int(non_sales_invoice.sum()),
     "zero_or_negative_price_rows_after_dedup": int(nonpositive_price.sum()),
+    "nonpositive_price_rows_excluded_from_sales": int((nonpositive_price & ~adjustment_mask).sum()),
     "missing_required_field_rows_after_dedup": int(bad_required.sum()),
     "analysis_sales_rows": int(len(sales)),
     "return_or_adjustment_rows": int(len(returns)),
