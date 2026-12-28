@@ -2,9 +2,9 @@
 
 ## Executive readout
 
-SignalCart uses separate sales and customer denominators. The eligible positive-sales baseline is **£10.64m before returns** across **19,960 invoices**. Recorded cancellation/negative-quantity adjustments are tracked in a separate table at **£894k absolute line value**. That number is an audit queue, not a customer-level return rate.
+SignalCart uses separate sales and customer denominators. The eligible positive-sales baseline is **£10.63m before returns** across **19,959 invoices**. Recorded cancellation, negative-quantity, and non-sales invoice adjustments are tracked in a separate table at **£927k absolute line value**. That number is an audit queue, not a customer-level return rate.
 
-**Customer identity is the main blind spot.** 135,080 of 541,909 raw lines (24.9%) lack a customer ID. Those lines carry £1.755m, or 16.5%, of eligible positive sales. Keep them in company sales; leave them out of customer counts and RFM scores. The UCI catalogue marks the dataset as having no missing values, so this is a source-metadata discrepancy worth flagging.
+**Customer identity is the main blind spot.** 135,080 of 541,909 raw lines (24.9%) lack a customer ID. Those lines carry £1.744m, or 16.4%, of eligible positive sales. Keep them in company sales; leave them out of customer counts and RFM scores. The UCI catalogue marks the dataset as having no missing values, so this is a source-metadata discrepancy worth flagging.
 
 **Repeat behavior is concentrated among identified buyers.** 2,845 of 4,338 identified customers (65.6%) made at least two distinct eligible orders. They generated 93.1% of identified-customer sales during this observed window. This is a historical count, not a retention rate or a measure of loyalty.
 
@@ -32,4 +32,4 @@ The top 10 stock codes account for 10.8% of eligible sales value. The most impor
 
 ## Method note
 
-Exact duplicate rows are removed once. Eligible positive sales require a nonblank invoice, stock code, date and country, a positive quantity, a positive unit price, and an invoice number that does not start with `C`. Missing descriptions are labelled `Unknown description`. Missing customer IDs are preserved. Recorded adjustment lines require a cancellation prefix or negative quantity and positive unit price. All monetary values are in GBP.
+Exact duplicate rows are removed once. Eligible positive sales require a nonblank invoice, stock code, date and country, a positive quantity, a positive unit price, and a numeric product invoice number. Cancellation, negative-quantity, and non-sales adjustment invoice lines are kept in the separate audit. In particular, the three `Adjust bad debt` records (invoice IDs `A563185` to `A563187`) are excluded from product sales even though the first record has a positive amount. Missing descriptions are labelled `Unknown description`. Missing customer IDs are preserved. All monetary values are in GBP.
