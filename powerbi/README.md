@@ -1,28 +1,28 @@
 # Power BI report kit
 
-This folder supplies the Power Query, DAX, theme, field map, and build sequence for the Week 1 report prototype. The complete positive-sales fact table is compressed to keep the project easy to share. Power Query decompresses it when the model refreshes.
+## Open the saved report
 
-## Build the report in Power BI Desktop
+Open `SignalCart_Week1.pbix` in Power BI Desktop. It contains one report page and an imported table named `sales_clean` from the cleaned UCI Online Retail transactions.
 
-1. Unzip the project folder and open Power BI Desktop.
-2. Use **Get data → Blank query → Advanced Editor**. Paste the contents of `FactSales.pq` and change `ProjectRoot` to the extracted project folder path. Name the query `FactSales`.
-3. Repeat with `FactReturns.pq`, updating the same path. Name the query `FactReturns`.
-4. Repeat with `CustomerRFM.pq`, updating the same path. Name the query `CustomerRFM`.
-5. Add the dimension and measure definitions from `Model_and_measures.dax`. Hide raw customer IDs after relationships are created.
-6. Create one-to-many, single-direction relationships from each dimension to both applicable facts: `DimDate[Date]` to the date-only key, `DimCountry[Country]` to `Country`, `DimProduct[StockCode]` to `StockCode`, and `DimCustomer[CustomerID]` to nonblank customer keys. Relate `DimCustomer[CustomerID]` one-to-one to `CustomerRFM[CustomerID]`. Do not relate the two fact tables directly.
-7. Mark `DimDate` as the date table. Sort `DimDate[MonthLabel]` by `DimDate[MonthStart]`. Turn off automatic date/time for the model.
-8. Import `SignalCart_Theme.json` through **View → Browse for themes**.
-9. Build the first report page using `Report_blueprint.md`. The screenshot prototype is `../reports/dashboard_prototype.svg`.
+The current page includes:
 
-## Report page
+- Eligible sales before returns, shown as a total card.
+- Total units, shown as an automatically rounded card.
+- Country revenue in a horizontal bar chart.
+- Revenue by month in a line chart. December 2011 is partial through December 9; see the project notes for this period caveat.
+- Units by weekday in a column chart.
 
-- Four KPI cards: sales before returns, eligible invoices, identified customers, recorded adjustment value.
-- Column chart: monthly eligible sales, with December 2011 labelled as partial.
-- Bar chart: country share, sorted by revenue.
-- Bar chart: top product codes by revenue. The source has no category field.
-- Customer quality panel: anonymous sales share, multi-order customer count/share, and RFM tier summary.
-- Slicers: date, country, product code. Keep customer analysis filtered to identified IDs.
+The page is a first-pass Week 1 prototype. The saved PBIX uses the cleaned sales table only; it does not yet load the separate returns audit or customer RFM table, build the star schema, or add the planned slicers. Power BI's import summary reported 524,878 rows loaded and one error. Review Power Query's error details before using the PBIX for decisions.
 
-## Reproducibility note
+## Advanced model kit
 
-The supplied project includes a ready-to-import data file and query text. No `.pbix` or `.pbip` has been authored or validated in this workspace because Power BI Desktop is unavailable here. The slide deck and SVG are report prototypes, not screenshots from Power BI Desktop.
+`FactSales.pq`, `FactReturns.pq`, and `CustomerRFM.pq` provide Power Query M for a fuller model. They use a placeholder `ProjectRoot`; update it to the extracted project folder before running the queries. `Model_and_measures.dax` and `Report_blueprint.md` describe the proposed dimensions, measures, and fuller report page. Those pieces are supplied for a next pass and are not all present in `SignalCart_Week1.pbix`.
+
+`SignalCart_Theme.json` is the supplied theme file. Import it with **View → Browse for themes** if you want to apply the project palette to a rebuilt report.
+
+## Data and measure notes
+
+- `LineRevenueGBP` totals eligible positive sales before returns; it is not net revenue after returns.
+- The current PBIX card rounds totals for display. The analysis tables and README contain the precise values.
+- Country and weekday charts respond to cross-filter selections. The country visual can scroll through the countries.
+- The separately supplied returns table is an adjustment audit, not a matched customer return rate.
