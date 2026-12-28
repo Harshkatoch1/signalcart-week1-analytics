@@ -20,14 +20,14 @@ Which sales and customer signals can a manager use now, and what must be validat
 
 | KPI | Definition |
 | --- | --- |
-| Eligible sales before returns | Sum of `Quantity × UnitPrice` for positive-quantity, positive-price lines after exact duplicate removal, excluding invoices whose number starts with `C`. |
+| Eligible sales before returns | Sum of `Quantity × UnitPrice` for positive-quantity, positive-price product lines after exact duplicate removal, excluding cancellation invoices and non-sales adjustment invoices. |
 | Orders | Distinct invoice numbers among eligible sales lines. |
 | Units | Sum of positive quantities in eligible sales lines. |
 | Average order value | Eligible sales before returns divided by eligible invoice count. |
 | Known customers | Distinct non-null `CustomerID` values in eligible sales lines. |
 | Anonymous sales share | Eligible sales value on lines with blank `CustomerID` divided by all eligible sales value. |
 | Multi-order customer | An identified customer with at least two distinct eligible invoice numbers during the observed period. |
-| Recorded adjustment value | Sum of absolute `Quantity × UnitPrice` for deduplicated lines with a cancellation invoice prefix or negative quantity and positive unit price. This is an audit measure, not a return rate. |
+| Recorded adjustment value | Sum of absolute `Quantity × UnitPrice` for deduplicated cancellation/negative-quantity lines with positive unit price and non-sales adjustment invoices. This is an audit measure, not a return rate. |
 | RFM score | Quintile scores from recency (5 = most recent), invoice frequency, and monetary sales (5 = highest), using identified customers only. `Core` means a combined score of 12–15. |
 
 ## Data and scope
