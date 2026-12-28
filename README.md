@@ -4,8 +4,8 @@
 
 ## What the data says
 
-- **£10.64m** in eligible positive sales before returns, from **19,960 invoices** and **5.57m units**.
-- **24.9%** of raw invoice lines have no customer ID. Those lines represent **16.5%** of eligible sales value, so the sales baseline and the customer baseline need different denominators.
+- **£10.63m** in eligible product sales before returns, from **19,959 invoices** and **5.57m units**.
+- **24.9%** of raw invoice lines have no customer ID. Those lines represent **16.4%** of eligible sales value, so the sales baseline and the customer baseline need different denominators.
 - Among **4,338 identified buyers**, **2,845 (65.6%)** placed at least two eligible orders. These buyers account for **93.1%** of identified-customer sales in the observed window.
 - The United Kingdom contributes **84.6%** of eligible sales. The dataset has 38 country values.
 - The largest complete month is November 2011 at **£1.50m**. December 2011 is only observed through December 9 and is labelled partial.
@@ -57,7 +57,7 @@ Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. DOI
 
 - The dataset has no product category. The prototype ranks product codes and descriptions; it does not invent a category taxonomy.
 - Customer ID is missing for many lines. Sales totals retain anonymous lines, while customer analyses use known IDs only.
-- Recorded return/cancellation lines are shown separately. They are not a customer-level return rate because the source does not provide a reliable original-order link for every adjustment.
+- Cancellation, negative-quantity, and non-sales invoice adjustments are shown separately. The `Adjust bad debt` records are not counted as product sales. The adjustment audit is not a customer-level return rate because the source does not provide a reliable original-order link for every adjustment.
 - The date range has only one complete annual cycle and an incomplete December 2011. Forecasting is a next-phase task after stronger validation.
 
 ## Live links
