@@ -97,7 +97,7 @@ text(1008, 616, "UK concentration is a portfolio exposure, not a growth driver."
 rect(42, 670, 742, 282, WHITE, 18)
 text(68, 710, "Customer signal", 22, NAVY, 700)
 text(68, 736, "Identity missing on 24.9% of raw lines", 14, MUTED)
-text(68, 788, "16.5%", 32, TEAL, 700)
+text(68, 788, "16.4%", 32, TEAL, 700)
 text(68, 814, "of eligible sales value has no customer ID", 14, INK)
 rect(68, 840, 670, 22, "#E7EDF1", 11)
 rect(68, 840, 670 * summary["anonymous_revenue_share_pct"] / 100, 22, AMBER, 11)
