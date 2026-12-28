@@ -129,13 +129,13 @@ const presentation = Presentation.create({ slideSize: { width: 1280, height: 720
 {
   const slide = presentation.slides.add();
   slide.background.fill = WHITE;
-  header(slide, "A clear baseline starts with non-overlapping rules", "524,878 lines remain in the positive-sales view after the stated exclusions.", 3);
+  header(slide, "A clear baseline starts with non-overlapping rules", "524,877 lines remain in the positive-sales view after the stated exclusions.", 3);
   const steps = [
     { label: "Raw invoice lines", value: 541909, color: NAVY, detail: "UCI source rows" },
     { label: "Exact duplicates", value: -5268, color: "#8291A7", detail: "Removed once" },
-    { label: "Non-positive price", value: -2512, color: "#B7C4CF", detail: "Excluded from sales" },
-    { label: "Cancellation / negative quantity", value: -9251, color: AMBER, detail: "Moved to audit view" },
-    { label: "Eligible positive sales", value: 524878, color: TEAL, detail: "524,878 invoice lines" },
+    { label: "Other non-positive price", value: -2510, color: "#B7C4CF", detail: "Excluded from sales" },
+    { label: "Returns / non-sales adjustments", value: -9254, color: AMBER, detail: "Moved to audit view" },
+    { label: "Eligible positive sales", value: 524877, color: TEAL, detail: "524,877 invoice lines" },
   ];
   const y = 236;
   const widths = [174, 170, 170, 170, 174];
@@ -155,7 +155,7 @@ const presentation = Presentation.create({ slideSize: { width: 1280, height: 720
   box(slide, 64, 470, 1152, 124, NAVY, 15);
   txt(slide, "Customer identity stays visible", 92, 490, 390, 34, { size: 20, color: WHITE, bold: true });
   txt(slide, "135,080 raw lines have no CustomerID. Keep those purchases in sales totals, and exclude them from customer counts and RFM.", 92, 535, 1030, 37, { size: 15, color: "#E2E9F3" });
-  notes(slide, "The row-count bridge is exact: 541,909 minus 5,268 duplicate rows minus 9,251 adjustment rows minus 2,512 non-positive price rows equals 524,878 positive sales lines. Missing descriptions are set to Unknown description; blank CustomerIDs are preserved.");
+  notes(slide, "The row-count bridge is exact: 541,909 minus 5,268 duplicate rows minus 9,254 cancellation, negative-quantity, and non-sales adjustment rows minus 2,510 other non-positive-price rows equals 524,877 positive sales lines. The three Adjust bad debt records (A563185 to A563187) are excluded from product sales and retained in the audit. Missing descriptions are set to Unknown description; blank CustomerIDs are preserved.");
 }
 
 // 4. Monthly trend
@@ -261,9 +261,9 @@ const presentation = Presentation.create({ slideSize: { width: 1280, height: 720
     plotAreaLine: { style: "solid", fill: "none", width: 0 },
   });
   shareChart.series.getItemAt(0).apply({ name: "Revenue identity", points: [{ idx: 1, fill: AMBER }] });
-  txt(slide, "83.5%", 378, 252, 112, 36, { size: 20, color: TEAL, bold: true });
+  txt(slide, "83.6%", 378, 252, 112, 36, { size: 20, color: TEAL, bold: true });
   txt(slide, "with ID", 380, 284, 112, 25, { size: 12, color: INK });
-  txt(slide, "16.5%", 378, 324, 112, 42, { size: 26, color: AMBER, bold: true });
+  txt(slide, "16.4%", 378, 324, 112, 42, { size: 26, color: AMBER, bold: true });
   txt(slide, "sales with no ID", 380, 366, 118, 30, { size: 13, color: INK });
   txt(slide, "24.9% of raw lines have no CustomerID", 88, 537, 404, 27, { size: 13, color: NAVY, bold: true });
   box(slide, 554, 187, 662, 408, WHITE, 18, "#DDE5EB", 1);
@@ -389,18 +389,20 @@ execFileSync(RUNTIME_PYTHON, [path.join(__dirname, "patch_chart_workbook_fonts.p
 // Finalize from the private draft to the project presentation path.
 const skillDir = "C:/Users/katoc/.codex/plugins/cache/openai-primary-runtime/presentations/26.1221.11919/skills/presentations";
 const { finalizePresentation } = await import(pathToFileURL(path.join(skillDir, "container_tools/artifact_tool_utils.mjs")).href);
-const finalPath = path.join(ROOT, "presentation", "SignalCart_Week1_Showcase.pptx");
+const finalPath = path.join(WORK, "..", "presentation-final", "SignalCart_Week1_Showcase_v2.pptx");
+await fs.mkdir(path.dirname(finalPath), { recursive: true });
 let finalResult;
 try {
   finalResult = await finalizePresentation({
-    requestedSlideCount: 7,
+    requestedSlideCount: 8,
     workspaceDir: ROOT,
     candidatePath,
     finalPath,
+    sourcePresentationPath: path.join(ROOT, "presentation", "SignalCart_Week1_Showcase.pptx"),
     pythonExecutable: RUNTIME_PYTHON,
     integrityValidatorPath: path.join(skillDir, "container_tools/inspect_presentation_package_integrity.py"),
     layoutValidatorPath: path.join(skillDir, "container_tools/inspect_presentation_layout_geometry.py"),
-    layoutArgs: ["--expected-slide-size-emu", "12192000,6858000", "--cover-role", "cover", "--validate-bullet-geometry", "--require-data-issue-slide", "6"],
+    layoutArgs: ["--expected-slide-size-emu", "12192000,6858000", "--cover-role", "preserve", "--validate-bullet-geometry", "--require-data-issue-slide", "6"],
     requiredNativeChartOwnerSlides: [4, 5, 6],
     materializeLiteralChartWorkbooks: true,
     fontPolicy: { basis: "design", families: [FONT] },
